@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Brian Kimtai | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <img src="./profile.jpg" alt="Brayan's Profile Picture" class="profile-pic" />
+    <h1>Brian Kimtai</h1>
+    <h2>Applied Statistics with Computing</h2>
+    <a href="Brayankimtai_cv.pdf" download class="cv-btn">Download CV</a>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I'm Brian Kimtai, a final-year student at Moi University pursuing Applied Statistics with Computing.  
+      My interests lie at the intersection of data analysis, software development, and real-world problem-solving.  
+      I have experience working with KEBS in quality assurance, conducting statistical research on topics like affordable housing and TB mortality trends, and developing tech solutions such as Smart Locator—a platform for house hunting and business idea generation.  
+      I'm passionate about using data to influence decisions and build impactful tools for people.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Python (Data Analysis, Pandas, Matplotlib)</li>
+      <li>R (Statistical Modeling & Visualization)</li>
+      <li>SPSS & Stata</li>
+      <li>MySQL</li>
+      <li>Time Series Analysis</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+      <h3>TB Mortality Rate Analysis using Time Series</h3>
+      <p>
+        A statistical project comparing TB-related mortality rates in Africa and other regions using Time Series modeling in R.  
+        The analysis identifies trends and helps inform policy recommendations for health interventions.
+      </p>
+      <a href="tb_mortality_analysis.pdf" download>Download pdf</a>
+    </div>
+
+    <div class="project">
+      <h3>Smart Locator (Ongoing)</h3>
+      <p>
+        A web app that helps users find houses and business ideas based on their location.  
+        Includes real-time mapping, listings, and intelligent suggestions. Built using React and Google Maps API.
+      </p>
+      <a href="#" target="_blank">Preview (coming soon)</a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form action="#" method="post">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required/>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required/>
+
+      <label for="subject">Subject:</label>
+      <input type="text" id="subject" name="subject"/>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Brian Kimtai</p>
+  </footer>
+</body>
+</html>
